@@ -16,7 +16,7 @@ A premium, single-page developer portfolio built with React, Vite, and Tailwind 
 ## 🛠️ Tech Stack
 
 - **React 19**: Frontend framework.
-- **Vite**: Ultra-fast build tool and development server.
+- **NextJS**: Ultra-fast build tool and development server.
 - **Tailwind CSS v4**: Utility-first CSS for modern, high-performance styling.
 - **Lucide React**: Beautifully simple, consistent icon set.
 - **TypeScript**: Typed JavaScript for better developer experience and robustness.
